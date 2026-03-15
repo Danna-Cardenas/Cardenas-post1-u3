@@ -25,6 +25,4 @@ En el desarrollo se aplicaron conceptos como:
 2. Abrir la carpeta en Visual Studio Code.
 3. Ejecutar el archivo index.html con la extensión Live Server.
 
-## Captura de pantalla
 
-Insertar aquí una captura del resultado final de la página.
